@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 80">
+  <g>
+    <path d="M40 8a32 32 0 1 0 0 64 32 32 0 0 0 0-64Zm0 7a25 25 0 0 1 15.5 44.6A16 16 0 0 0 40 46a16 16 0 0 0-15.5 13.6A25 25 0 0 1 40 15Z" fill="#C8102E"/>
+    <circle cx="40" cy="32" r="8" fill="#4A4F54"/>
+    <path d="M33 41h14v16a7 7 0 0 1-14 0V41Z" fill="#4A4F54"/>
+  </g>
+  <g fill="#4A4F54" font-family="'Segoe UI', Arial, sans-serif" font-weight="800">
+    <text x="90" y="46" font-size="24" letter-spacing="1.5">İSKENDERUN TEKNİK</text>
+    <text x="90" y="66" font-size="12" letter-spacing="4" font-weight="600">Ü N İ V E R S İ T E S İ</text>
+  </g>
+</svg>

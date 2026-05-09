@@ -1,0 +1,262 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.textarea {
+  resize: vertical;
+  min-height: 100px;
+  line-height: 1.55;
+  padding: 12px 14px;
+}
+
+.submitRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.tip {
+  font-size: 12px;
+  color: var(--color-muted);
+  line-height: 1.4;
+}
+
+.hint {
+  font-size: 13px;
+  color: var(--color-muted);
+  padding: 18px 20px;
+  background: var(--color-surface-alt);
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-md);
+  line-height: 1.65;
+}
+
+/* Answer card */
+.answerCard {
+  border: 1px solid var(--color-border);
+  border-top: 3px solid var(--color-primary);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  overflow: hidden;
+}
+
+.answerHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 14px 20px;
+  background: var(--color-surface-alt);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.answerLabel {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  border: 1px solid rgba(200, 16, 46, 0.12);
+  flex-shrink: 0;
+}
+
+.answerQ {
+  font-size: 13px;
+  color: var(--color-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 75%;
+  font-style: italic;
+}
+
+/* Rendered markdown body */
+.answerBody {
+  font-size: 14.5px;
+  line-height: 1.78;
+  color: var(--color-ink);
+  padding: 20px 24px;
+}
+
+.mdPara {
+  margin: 0 0 10px;
+  line-height: 1.78;
+}
+
+.mdPara:last-child {
+  margin-bottom: 0;
+}
+
+.mdList {
+  margin: 0 0 10px;
+  padding-left: 22px;
+}
+
+.mdList:last-child {
+  margin-bottom: 0;
+}
+
+.mdItem {
+  margin-bottom: 5px;
+  line-height: 1.7;
+}
+
+.mdItem:last-child {
+  margin-bottom: 0;
+}
+
+/* Sources */
+.sources {
+  margin: 0;
+  padding: 14px 20px 16px;
+  border-top: 1px solid var(--color-border);
+  background: #fafbfc;
+}
+
+.sourcesTitle {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: var(--color-muted);
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.sourceList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Kaynak kartı */
+.sourceCard {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-left: 3px solid var(--color-primary-soft);
+  border-radius: var(--radius-md);
+  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sourceCardHeader {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.sourceIndex {
+  font-weight: 700;
+  color: var(--color-primary);
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.sourceFile {
+  color: var(--color-ink);
+  font-size: 13px;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 240px;
+  flex: 1;
+}
+
+.sourceChunk {
+  font-size: 11px;
+  color: var(--color-muted);
+  background: var(--color-surface-alt);
+  border: 1px solid var(--color-border);
+  padding: 2px 8px;
+  border-radius: 999px;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+/* Meta satırı: kategori + kalite badge'leri */
+.sourceCardMeta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.sourceCategoryBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+  border: 1px solid rgba(200, 16, 46, 0.14);
+  text-transform: lowercase;
+}
+
+.sourceQualityBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.quality_high {
+  background: var(--color-success-soft);
+  color: var(--color-success);
+  border: 1px solid #C8E7DB;
+}
+
+.quality_medium {
+  background: #FFF8EC;
+  color: #92600A;
+  border: 1px solid #F5DDA8;
+}
+
+.quality_low {
+  background: var(--color-danger-soft);
+  color: var(--color-danger);
+  border: 1px solid #F9C9C3;
+}
+
+.quality_unknown {
+  background: var(--color-surface-alt);
+  color: var(--color-muted);
+  border: 1px solid var(--color-border);
+}
+
+/* Snippet metni */
+.sourceSnippet {
+  margin: 2px 0 0;
+  font-size: 12px;
+  color: var(--color-muted);
+  line-height: 1.65;
+  border-top: 1px solid var(--color-border);
+  padding-top: 6px;
+  font-style: italic;
+}
